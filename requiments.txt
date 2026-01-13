@@ -1,0 +1,9 @@
+streamlit
+pydub
+openai
+PyPDF2
+google-cloud-speech
+google-cloud-storage
+google-cloud-language
+
+
